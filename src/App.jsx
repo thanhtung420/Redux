@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import ProductList from "./features/ProductList";
 import Cart from "./features/Cart";
+import "./App.css";
 
 function App() {
   const [cart, setCart] = useState([]);
